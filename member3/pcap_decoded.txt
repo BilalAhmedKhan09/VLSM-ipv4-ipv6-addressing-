@@ -1,0 +1,111 @@
+22:43:14.031965 IP (tos 0xc0, ttl 1, id 46114, offset 0, flags [none], proto OSPF (89), length 68)
+    10.100.0.225 > 224.0.0.5: OSPFv2, Hello, length 48
+	Router-ID 1.1.1.1, Backbone Area, Authentication Type: none (0)
+	Options [External]
+	  Hello Timer 10s, Dead Timer 40s, Mask 255.255.255.252, Priority 1
+	  Neighbor List:
+	    2.2.2.2
+22:43:14.031965 IP (tos 0xc0, ttl 1, id 46111, offset 0, flags [none], proto OSPF (89), length 68)
+    10.100.0.226 > 224.0.0.5: OSPFv2, Hello, length 48
+	Router-ID 2.2.2.2, Backbone Area, Authentication Type: none (0)
+	Options [External]
+	  Hello Timer 10s, Dead Timer 40s, Mask 255.255.255.252, Priority 1
+	  Neighbor List:
+	    1.1.1.1
+22:43:15.059595 IP6 (class 0xc0, flowlabel 0x310b7, hlim 1, next-header OSPF (89), payload length 40) fe80::a8c1:abff:fe15:c2be > ff02::5: OSPFv3, Hello, length 40
+	Router-ID 1.1.1.1, Backbone Area
+	Options [V6, External, Router]
+	  Hello Timer 10s, Dead Timer 40s, Interface-ID 0.0.0.17, Priority 1
+	  Neighbor List:
+	    2.2.2.2
+22:43:15.695836 IP6 (class 0xc0, flowlabel 0x4574a, hlim 1, next-header OSPF (89), payload length 40) fe80::a8c1:abff:fea5:ae2b > ff02::5: OSPFv3, Hello, length 40
+	Router-ID 2.2.2.2, Backbone Area
+	Options [V6, External, Router]
+	  Hello Timer 10s, Dead Timer 40s, Interface-ID 0.0.0.16, Priority 1
+	  Neighbor List:
+	    1.1.1.1
+22:43:23.320664 IP (tos 0x0, ttl 63, id 49621, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.100.0.2 > 10.100.0.194: ICMP echo request, id 49420, seq 1, length 64
+22:43:23.320759 IP (tos 0x0, ttl 63, id 57488, offset 0, flags [none], proto ICMP (1), length 84)
+    10.100.0.194 > 10.100.0.2: ICMP echo reply, id 49420, seq 1, length 64
+22:43:24.032387 IP (tos 0xc0, ttl 1, id 46112, offset 0, flags [none], proto OSPF (89), length 68)
+    10.100.0.226 > 224.0.0.5: OSPFv2, Hello, length 48
+	Router-ID 2.2.2.2, Backbone Area, Authentication Type: none (0)
+	Options [External]
+	  Hello Timer 10s, Dead Timer 40s, Mask 255.255.255.252, Priority 1
+	  Neighbor List:
+	    1.1.1.1
+22:43:24.032410 IP (tos 0xc0, ttl 1, id 46115, offset 0, flags [none], proto OSPF (89), length 68)
+    10.100.0.225 > 224.0.0.5: OSPFv2, Hello, length 48
+	Router-ID 1.1.1.1, Backbone Area, Authentication Type: none (0)
+	Options [External]
+	  Hello Timer 10s, Dead Timer 40s, Mask 255.255.255.252, Priority 1
+	  Neighbor List:
+	    2.2.2.2
+22:43:24.330109 IP (tos 0x0, ttl 63, id 49719, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.100.0.2 > 10.100.0.194: ICMP echo request, id 49420, seq 2, length 64
+22:43:24.330173 IP (tos 0x0, ttl 63, id 57532, offset 0, flags [none], proto ICMP (1), length 84)
+    10.100.0.194 > 10.100.0.2: ICMP echo reply, id 49420, seq 2, length 64
+22:43:25.060873 IP6 (class 0xc0, flowlabel 0x310b7, hlim 1, next-header OSPF (89), payload length 40) fe80::a8c1:abff:fe15:c2be > ff02::5: OSPFv3, Hello, length 40
+	Router-ID 1.1.1.1, Backbone Area
+	Options [V6, External, Router]
+	  Hello Timer 10s, Dead Timer 40s, Interface-ID 0.0.0.17, Priority 1
+	  Neighbor List:
+	    2.2.2.2
+22:43:25.357858 IP (tos 0x0, ttl 63, id 49832, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.100.0.2 > 10.100.0.194: ICMP echo request, id 49420, seq 3, length 64
+22:43:25.357952 IP (tos 0x0, ttl 63, id 57732, offset 0, flags [none], proto ICMP (1), length 84)
+    10.100.0.194 > 10.100.0.2: ICMP echo reply, id 49420, seq 3, length 64
+22:43:25.696473 IP6 (class 0xc0, flowlabel 0x4574a, hlim 1, next-header OSPF (89), payload length 40) fe80::a8c1:abff:fea5:ae2b > ff02::5: OSPFv3, Hello, length 40
+	Router-ID 2.2.2.2, Backbone Area
+	Options [V6, External, Router]
+	  Hello Timer 10s, Dead Timer 40s, Interface-ID 0.0.0.16, Priority 1
+	  Neighbor List:
+	    1.1.1.1
+22:43:26.377385 IP (tos 0x0, ttl 63, id 49961, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.100.0.2 > 10.100.0.194: ICMP echo request, id 49420, seq 4, length 64
+22:43:26.377416 IP (tos 0x0, ttl 63, id 57888, offset 0, flags [none], proto ICMP (1), length 84)
+    10.100.0.194 > 10.100.0.2: ICMP echo reply, id 49420, seq 4, length 64
+22:43:27.401477 IP (tos 0x0, ttl 63, id 50140, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.100.0.2 > 10.100.0.194: ICMP echo request, id 49420, seq 5, length 64
+22:43:27.401519 IP (tos 0x0, ttl 63, id 58012, offset 0, flags [none], proto ICMP (1), length 84)
+    10.100.0.194 > 10.100.0.2: ICMP echo reply, id 49420, seq 5, length 64
+22:43:28.553766 ARP, Ethernet (len 6), IPv4 (len 4), Request who-has 10.100.0.226 tell 10.100.0.225, length 28
+22:43:28.553922 ARP, Ethernet (len 6), IPv4 (len 4), Request who-has 10.100.0.225 tell 10.100.0.226, length 28
+22:43:28.553932 ARP, Ethernet (len 6), IPv4 (len 4), Reply 10.100.0.225 is-at aa:c1:ab:15:c2:be, length 28
+22:43:28.554108 ARP, Ethernet (len 6), IPv4 (len 4), Reply 10.100.0.226 is-at aa:c1:ab:a5:ae:2b, length 28
+22:43:34.032378 IP (tos 0xc0, ttl 1, id 46113, offset 0, flags [none], proto OSPF (89), length 68)
+    10.100.0.226 > 224.0.0.5: OSPFv2, Hello, length 48
+	Router-ID 2.2.2.2, Backbone Area, Authentication Type: none (0)
+	Options [External]
+	  Hello Timer 10s, Dead Timer 40s, Mask 255.255.255.252, Priority 1
+	  Neighbor List:
+	    1.1.1.1
+22:43:34.032397 IP (tos 0xc0, ttl 1, id 46116, offset 0, flags [none], proto OSPF (89), length 68)
+    10.100.0.225 > 224.0.0.5: OSPFv2, Hello, length 48
+	Router-ID 1.1.1.1, Backbone Area, Authentication Type: none (0)
+	Options [External]
+	  Hello Timer 10s, Dead Timer 40s, Mask 255.255.255.252, Priority 1
+	  Neighbor List:
+	    2.2.2.2
+22:43:35.062101 IP6 (class 0xc0, flowlabel 0x310b7, hlim 1, next-header OSPF (89), payload length 40) fe80::a8c1:abff:fe15:c2be > ff02::5: OSPFv3, Hello, length 40
+	Router-ID 1.1.1.1, Backbone Area
+	Options [V6, External, Router]
+	  Hello Timer 10s, Dead Timer 40s, Interface-ID 0.0.0.17, Priority 1
+	  Neighbor List:
+	    2.2.2.2
+22:43:35.698537 IP6 (class 0xc0, flowlabel 0x4574a, hlim 1, next-header OSPF (89), payload length 40) fe80::a8c1:abff:fea5:ae2b > ff02::5: OSPFv3, Hello, length 40
+	Router-ID 2.2.2.2, Backbone Area
+	Options [V6, External, Router]
+	  Hello Timer 10s, Dead Timer 40s, Interface-ID 0.0.0.16, Priority 1
+	  Neighbor List:
+	    1.1.1.1
+22:43:36.330612 IP6 (flowlabel 0xb2c6c, hlim 63, next-header ICMPv6 (58), payload length 64) 2001:db8:acad:1::2 > 2001:db8:acad:3::2: [icmp6 sum ok] ICMP6, echo request, id 49421, seq 1
+22:43:36.330707 IP6 (flowlabel 0xfc894, hlim 63, next-header ICMPv6 (58), payload length 64) 2001:db8:acad:3::2 > 2001:db8:acad:1::2: [icmp6 sum ok] ICMP6, echo reply, id 49421, seq 1
+22:43:37.353586 IP6 (flowlabel 0xb2c6c, hlim 63, next-header ICMPv6 (58), payload length 64) 2001:db8:acad:1::2 > 2001:db8:acad:3::2: [icmp6 sum ok] ICMP6, echo request, id 49421, seq 2
+22:43:37.353655 IP6 (flowlabel 0xfc894, hlim 63, next-header ICMPv6 (58), payload length 64) 2001:db8:acad:3::2 > 2001:db8:acad:1::2: [icmp6 sum ok] ICMP6, echo reply, id 49421, seq 2
+22:43:38.377819 IP6 (flowlabel 0xb2c6c, hlim 63, next-header ICMPv6 (58), payload length 64) 2001:db8:acad:1::2 > 2001:db8:acad:3::2: [icmp6 sum ok] ICMP6, echo request, id 49421, seq 3
+22:43:38.377916 IP6 (flowlabel 0xfc894, hlim 63, next-header ICMPv6 (58), payload length 64) 2001:db8:acad:3::2 > 2001:db8:acad:1::2: [icmp6 sum ok] ICMP6, echo reply, id 49421, seq 3
+22:43:39.402884 IP6 (flowlabel 0xb2c6c, hlim 63, next-header ICMPv6 (58), payload length 64) 2001:db8:acad:1::2 > 2001:db8:acad:3::2: [icmp6 sum ok] ICMP6, echo request, id 49421, seq 4
+22:43:39.402958 IP6 (flowlabel 0xfc894, hlim 63, next-header ICMPv6 (58), payload length 64) 2001:db8:acad:3::2 > 2001:db8:acad:1::2: [icmp6 sum ok] ICMP6, echo reply, id 49421, seq 4
+22:43:40.426883 IP6 (flowlabel 0xb2c6c, hlim 63, next-header ICMPv6 (58), payload length 64) 2001:db8:acad:1::2 > 2001:db8:acad:3::2: [icmp6 sum ok] ICMP6, echo request, id 49421, seq 5

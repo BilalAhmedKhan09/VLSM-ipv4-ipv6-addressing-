@@ -1,0 +1,39 @@
+=== CONDITION: Delay=0ms, Loss=0% ===
+--- Run 1 ---
+--- 10.100.0.194 ping statistics ---
+100 packets transmitted, 100 received, 0% packet loss, time 2380ms
+rtt min/avg/max/mdev = 0.057/0.149/0.321/0.044 ms
+--- Run 2 ---
+--- 10.100.0.194 ping statistics ---
+100 packets transmitted, 100 received, 0% packet loss, time 2384ms
+rtt min/avg/max/mdev = 0.063/0.148/0.329/0.042 ms
+--- Run 3 ---
+--- 10.100.0.194 ping statistics ---
+100 packets transmitted, 100 received, 0% packet loss, time 2384ms
+rtt min/avg/max/mdev = 0.062/0.152/0.355/0.047 ms
+=== CONDITION: Delay=50ms, Loss=2% ===
+--- Run 1 ---
+--- 10.100.0.194 ping statistics ---
+100 packets transmitted, 98 received, 2% packet loss, time 2106ms
+rtt min/avg/max/mdev = 50.176/50.752/51.771/0.425 ms, pipe 3
+--- Run 2 ---
+--- 10.100.0.194 ping statistics ---
+100 packets transmitted, 99 received, 1% packet loss, time 2088ms
+rtt min/avg/max/mdev = 50.222/50.755/51.737/0.436 ms, pipe 3
+--- Run 3 ---
+--- 10.100.0.194 ping statistics ---
+100 packets transmitted, 100 received, 0% packet loss, time 2114ms
+rtt min/avg/max/mdev = 50.183/50.827/51.681/0.447 ms, pipe 3
+=== CONDITION: Delay=100ms, Loss=5% ===
+--- Run 1 ---
+--- 10.100.0.194 ping statistics ---
+100 packets transmitted, 94 received, 6% packet loss, time 2223ms
+rtt min/avg/max/mdev = 100.205/100.831/101.758/0.464 ms, pipe 5
+--- Run 2 ---
+--- 10.100.0.194 ping statistics ---
+100 packets transmitted, 95 received, 5% packet loss, time 2227ms
+rtt min/avg/max/mdev = 100.209/100.797/101.782/0.445 ms, pipe 5
+--- Run 3 ---
+--- 10.100.0.194 ping statistics ---
+100 packets transmitted, 94 received, 6% packet loss, time 2230ms
+rtt min/avg/max/mdev = 100.210/100.774/101.696/0.453 ms, pipe 5
