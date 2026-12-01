@@ -1,0 +1,51 @@
+{
+  "lab": "vlsm-lab",
+  "routing": "ospf",
+  "platform": "ios",
+  "hosts": [
+    {
+      "node": "pc-a",
+      "ipv4": "10.100.0.2",
+      "ipv6": "2001:db8:acad:1::2",
+      "subnet": "HQ Engineering LAN"
+    },
+    {
+      "node": "pc-b",
+      "ipv4": "10.100.0.130",
+      "ipv6": "2001:db8:acad:2::2",
+      "subnet": "HQ Operations LAN"
+    },
+    {
+      "node": "pc-c",
+      "ipv4": "10.100.0.194",
+      "ipv6": "2001:db8:acad:3::2",
+      "subnet": "Branch Office LAN"
+    }
+  ],
+  "routers": [
+    {
+      "node": "r1",
+      "addrs4": [
+        "10.100.0.225",
+        "10.100.0.1",
+        "10.100.0.129"
+      ],
+      "addrs6": [
+        "2001:db8:acad:4::1",
+        "2001:db8:acad:1::1",
+        "2001:db8:acad:2::1"
+      ]
+    },
+    {
+      "node": "r2",
+      "addrs4": [
+        "10.100.0.226",
+        "10.100.0.193"
+      ],
+      "addrs6": [
+        "2001:db8:acad:4::2",
+        "2001:db8:acad:3::1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "lab_name": "vlsm-lab",
+  "frr_image": "quay.io/frrouting/frr:10.2.1",
+  "host_image": "ghcr.io/hellt/network-multitool",
+  "routers": {
+    "R1": {
+      "router_id": "1.1.1.1",
+      "interfaces": [
+        {"subnet": "WAN link 1",         "frr": "eth1", "ios": "GigabitEthernet0/0/0", "host_index": 1, "transit": true},
+        {"subnet": "HQ Engineering LAN", "frr": "eth2", "ios": "GigabitEthernet0/0/1", "host_index": 1, "peer_host": "PC-A"},
+        {"subnet": "HQ Operations LAN",  "frr": "eth3", "ios": "GigabitEthernet0/0/2", "host_index": 1, "peer_host": "PC-B"}
+      ]
+    },
+    "R2": {
+      "router_id": "2.2.2.2",
+      "interfaces": [
+        {"subnet": "WAN link 1",        "frr": "eth1", "ios": "GigabitEthernet0/0/0", "host_index": 2, "transit": true},
+        {"subnet": "Branch Office LAN", "frr": "eth2", "ios": "GigabitEthernet0/0/1", "host_index": 1, "peer_host": "PC-C"}
+      ]
+    }
+  }
+}

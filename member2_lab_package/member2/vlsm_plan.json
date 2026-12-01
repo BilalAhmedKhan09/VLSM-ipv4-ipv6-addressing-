@@ -1,0 +1,69 @@
+{
+  "base_ipv4": "10.100.0.0/20",
+  "base_ipv6": "2001:db8:acad::/48",
+  "growth_percent": 0,
+  "subnets": [
+    {
+      "name": "HQ Engineering LAN",
+      "required_hosts": 120,
+      "planned_hosts_with_growth": 120,
+      "ipv4_network": "10.100.0.0/25",
+      "prefix_length": 25,
+      "subnet_mask": "255.255.255.128",
+      "first_host": "10.100.0.1",
+      "last_host": "10.100.0.126",
+      "broadcast": "10.100.0.127",
+      "gateway": "10.100.0.1",
+      "ipv6_network": "2001:db8:acad:1::/64"
+    },
+    {
+      "name": "HQ Operations LAN",
+      "required_hosts": 55,
+      "planned_hosts_with_growth": 55,
+      "ipv4_network": "10.100.0.128/26",
+      "prefix_length": 26,
+      "subnet_mask": "255.255.255.192",
+      "first_host": "10.100.0.129",
+      "last_host": "10.100.0.190",
+      "broadcast": "10.100.0.191",
+      "gateway": "10.100.0.129",
+      "ipv6_network": "2001:db8:acad:2::/64"
+    },
+    {
+      "name": "Branch Office LAN",
+      "required_hosts": 28,
+      "planned_hosts_with_growth": 28,
+      "ipv4_network": "10.100.0.192/27",
+      "prefix_length": 27,
+      "subnet_mask": "255.255.255.224",
+      "first_host": "10.100.0.193",
+      "last_host": "10.100.0.222",
+      "broadcast": "10.100.0.223",
+      "gateway": "10.100.0.193",
+      "ipv6_network": "2001:db8:acad:3::/64"
+    },
+    {
+      "name": "WAN link 1",
+      "required_hosts": 2,
+      "planned_hosts_with_growth": 2,
+      "ipv4_network": "10.100.0.224/30",
+      "prefix_length": 30,
+      "subnet_mask": "255.255.255.252",
+      "first_host": "10.100.0.225",
+      "last_host": "10.100.0.226",
+      "broadcast": "10.100.0.227",
+      "gateway": null,
+      "ipv6_network": "2001:db8:acad:4::/64"
+    }
+  ],
+  "metrics": {
+    "requested_hosts": 205,
+    "vlsm_assigned_slots": 220,
+    "vlsm_wasted": 15,
+    "vlsm_utilization_percent": 93.18,
+    "flsm_assigned_slots": 504,
+    "flsm_wasted": 299,
+    "flsm_utilization_percent": 40.67,
+    "wasted_reduction_percent": 94.98
+  }
+}
