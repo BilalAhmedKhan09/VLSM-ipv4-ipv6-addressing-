@@ -37,7 +37,7 @@ def get_input():
     base_v4 = ask_network("Base IPv4 network", "10.100.0.0/20", 4)
     base_v6 = ask_network("Base IPv6 prefix ", "2001:db8:acad::/48", 6)
     growth = ask_number("Future growth % to reserve", 20)
-    wan_links = ask_number("Number of point-to-point WAN links", 1)
+    wan_links = 1
     print("\nEnter departments. Press Enter on an empty name to finish")
     print("(leave the first one empty to use the proposal's example).")
 
@@ -206,7 +206,6 @@ def save_json(requests, metrics, base_v4, base_v6, growth, filename="vlsm_plan.j
         json.dump(plan, f, indent=2)
     print("\nSaved plan to", filename)
 
-    # to accept any 3 custom departments
     path = "topology.json"
     if os.path.exists(path):
         with open(path, "r") as tf:
